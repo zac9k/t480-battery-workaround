@@ -1,0 +1,12 @@
+[Unit]
+Description=Hibernate on Internal Battery 0% Transition
+After=multi-user.target
+
+[Service]
+Type=simple
+ExecStart=/usr/local/sbin/internal-battery-hibernate.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
